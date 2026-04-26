@@ -1,0 +1,22 @@
+[project]
+name = "videoedit"
+version = "0.1.0"
+description = "Chat-driven AI video editor: drop a folder of takes, get a final.mp4."
+requires-python = ">=3.10"
+dependencies = [
+    "faster-whisper>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7",
+]
+
+[project.scripts]
+videoedit = "videoedit.cli:main"
+
+[tool.setuptools]
+packages = ["videoedit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
